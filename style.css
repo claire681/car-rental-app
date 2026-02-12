@@ -696,7 +696,7 @@ MODELS PAGE
 /* Hero */
 
 #hero {
-  background-image: url("assets/hero-bg.png");
+  background-image: url("assets/hero-bg.png.png");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -856,6 +856,21 @@ MODELS PAGE
 .model__btn:hover {
   background-color: #fa4226;
   box-shadow: 0 10px 15px 0 rgba(255, 83, 48, 0.5);
+}
+
+.models_list_spinner{
+  font-size: 40px;
+  margin: 0 auto;
+  animation: loading-spinner 1000ms infinite;
+}
+
+@keyframes loading-spinner{
+  0%{
+    rotate: 0deg;
+  }
+  100%{
+    rotate: 360deg;
+  }
 }
 
 /* XL Screens */

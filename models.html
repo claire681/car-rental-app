@@ -63,7 +63,7 @@
           <div class="row models__row">
             <div class="models__header">
               <h2 class="models__header__title">Vehicle Models</h2>
-              <select class="models__header__sort" onchange="renderModels()">
+              <select class="models__header__sort" id="models-sort" onchange="renderModels()">
                 <option class="models__header__sort__option" value="" disabled="" selected="">
                   Sort
                 </option>
@@ -79,39 +79,9 @@
               </select>
             </div>
             <div class="models__list" id="models-list">
-              <div class="model">
-                <img src="assets/model-img.png" alt="" class="model__img">
-                <div class="model__details model__details-1">
-                  <h3 class="model__details__name">Toyota Camry</h3>
-                  <h4 class="model__details__price">
-                    $25 <span class="model__details__price__span">per day</span>
-                  </h4>
-                </div>
-                <div class="model__details model__details-2">
-                  <div class="model__detail model__detail__rating">
-                    <i class="model__detail__icon fa-solid fa-star" aria-hidden="true"></i>
-                    <span class="model__detail__text">4.5 / 5</span>
-                  </div>
-                  <div class="model__detail model__detail-right">
-                    <i class="model__detail__icon fa-solid fa-car" aria-hidden="true"></i>
-                    <span class="model__detail__text">2023</span>
-                  </div>
-                  <div class="model__detail">
-                    <i class="model__detail__icon fa-solid fa-car" aria-hidden="true"></i>
-                    <span class="model__detail__text">Toyota</span>
-                  </div>
-                  <div class="model__detail model__detail-right">
-                    <i class="model__detail__icon fa-solid fa-car" aria-hidden="true"></i>
-                    <span class="model__detail__text">Manual</span>
-                  </div>
-                </div>
-                <button class="model__btn">
-                  <span class="model__btn__span">Book Ride</span>
-                  <i class="fa-regular fa-circle-check model__btn__icon" aria-hidden="true"></i>
-                </button>
-              </div>
+                
             </div>
-          </div>
+        
         </div>
       </section>
     </main>
